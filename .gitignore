@@ -1,0 +1,22 @@
+# Jupyter Notebook & JupyterLab cache/temp folders
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large trained models & serialized artifacts
+*.pkl
+*.joblib
+
+# Generated outputs & scratch/backup files
+10_Model Persistence and Inference with Joblib/output.csv
+10_Model Persistence and Inference with Joblib/input - Copy.csv
+*_old.py
+* - Copy.*
+
+# OS / Editor junk
+Thumbs.db
+.DS_Store
+.vscode/
